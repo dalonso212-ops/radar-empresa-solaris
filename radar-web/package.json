@@ -1,0 +1,10 @@
+{
+  "name": "radar-empresa-solaris",
+  "version": "1.0.0",
+  "description": "Buscador de empresas por radio — Radar Empresa by Solaris",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=14.0.0" }
+}
